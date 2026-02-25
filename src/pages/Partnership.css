@@ -1,0 +1,297 @@
+/* Partnership Page Styles */
+
+.partnership-page {
+    width: 100%;
+    background-color: #f7f6f0;
+    /* matching page background from screenshots */
+    min-height: 100vh;
+}
+
+/* --- Hero Section --- */
+.partnership-hero {
+    position: relative;
+    height: 75vh;
+    min-height: 500px;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+}
+
+.partnership-hero-image {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: 1;
+}
+
+.partnership-hero-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(to right, rgba(0, 0, 0, 0.7) 0%, rgba(0, 0, 0, 0.2) 60%, transparent 100%);
+    z-index: 2;
+}
+
+.partnership-hero-content {
+    position: relative;
+    z-index: 3;
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 0 4rem;
+    width: 100%;
+}
+
+.partnership-hero-subtitle {
+    color: white;
+    font-size: 0.9rem;
+    font-weight: 600;
+    margin-bottom: 1rem;
+}
+
+.partnership-hero-title {
+    color: white;
+    font-size: 3.8rem;
+    line-height: 1.1;
+    max-width: 600px;
+    margin-bottom: 1.5rem;
+    font-weight: 700;
+}
+
+.partnership-hero-description {
+    color: #e0e0e0;
+    font-size: 1rem;
+    max-width: 450px;
+    line-height: 1.5;
+}
+
+/* --- Content Wrapper --- */
+.partnership-content-wrapper {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 5rem 2rem;
+}
+
+/* --- Section Header --- */
+.partnership-section-header {
+    text-align: center;
+    margin-bottom: 3.5rem;
+}
+
+.partnership-section-header h2 {
+    font-size: 2.2rem;
+    color: #059669;
+    /* green */
+    margin-bottom: 0.5rem;
+}
+
+.partnership-section-header p {
+    color: #4b5563;
+    /* text secondary */
+    font-size: 1rem;
+}
+
+/* --- Why Partner Grid --- */
+.why-partner-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+    margin-bottom: 6rem;
+}
+
+.why-partner-card {
+    background-color: white;
+    padding: 2.25rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.02);
+}
+
+.why-partner-card h3 {
+    font-size: 1.1rem;
+    color: #059669;
+    /* Green title */
+    margin-bottom: 1rem;
+    font-weight: 600;
+}
+
+.why-partner-card p {
+    color: #4b5563;
+    font-size: 0.95rem;
+    line-height: 1.5;
+    margin: 0;
+}
+
+/* --- Value Proposition Section --- */
+.value-proposition-section {
+    display: flex;
+    gap: 4rem;
+    align-items: flex-start;
+}
+
+.value-prop-content {
+    flex: 1.5;
+}
+
+.value-prop-content h2 {
+    font-size: 1.8rem;
+    color: #059669;
+    margin-bottom: 2rem;
+}
+
+.value-prop-content p {
+    color: #4b5563;
+    font-size: 1rem;
+    line-height: 1.6;
+    margin-bottom: 1.25rem;
+}
+
+.value-prop-content strong {
+    color: #111827;
+    font-weight: 600;
+}
+
+.who-we-work-with-card {
+    flex: 1;
+    background-color: #f1ebd8;
+    /* Matches the beige card from the screenshot */
+    padding: 2.5rem;
+    border-radius: 12px;
+}
+
+.who-we-work-with-card h3 {
+    font-size: 1.15rem;
+    color: #059669;
+    margin-bottom: 1.25rem;
+    font-weight: 600;
+}
+
+.who-we-work-with-card ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+}
+
+.who-we-work-with-card li {
+    position: relative;
+    padding-left: 1rem;
+    margin-bottom: 0.85rem;
+    color: #4b5563;
+    font-size: 0.9rem;
+    line-height: 1.4;
+}
+
+.who-we-work-with-card li::before {
+    content: "•";
+    color: inherit;
+    /* small bullet point color matches text */
+    position: absolute;
+    left: 0;
+    top: 0;
+    font-size: 1rem;
+    line-height: 1.4;
+}
+
+/* --- Explore a Partnership Section --- */
+.explore-partnership-section {
+    display: flex;
+    gap: 4rem;
+    align-items: center;
+    margin-top: 6rem;
+    margin-bottom: 2rem;
+}
+
+.explore-content {
+    flex: 1.2;
+}
+
+.explore-content h2 {
+    font-size: 2rem;
+    color: #059669;
+    margin-bottom: 1rem;
+}
+
+.explore-content p {
+    color: #4b5563;
+    font-size: 1.05rem;
+    line-height: 1.6;
+}
+
+.explore-contact-card {
+    flex: 1;
+    background-color: white;
+    padding: 2.5rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+}
+
+.explore-contact-card h3 {
+    font-size: 1.15rem;
+    color: #059669;
+    margin-bottom: 0.5rem;
+    font-weight: 600;
+}
+
+.contact-details {
+    margin-bottom: 2rem;
+}
+
+.contact-details p {
+    color: #4b5563;
+    font-size: 0.9rem;
+    margin-bottom: 0.5rem;
+}
+
+.contact-details a {
+    color: #059669;
+    text-decoration: none;
+}
+
+.contact-details a:hover {
+    text-decoration: underline;
+}
+
+.btn-contact-team {
+    width: 100%;
+    background-color: #059669;
+    color: white;
+    font-weight: 600;
+    padding: 0.85rem;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.2s;
+    font-size: 1rem;
+}
+
+.btn-contact-team:hover {
+    background-color: #047857;
+}
+
+/* --- Responsive Adjustments --- */
+@media screen and (max-width: 900px) {
+    .why-partner-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .value-proposition-section {
+        flex-direction: column;
+        gap: 3rem;
+    }
+
+    .explore-partnership-section {
+        flex-direction: column;
+        gap: 3rem;
+    }
+
+    .partnership-hero-content {
+        padding: 0 2rem;
+    }
+
+    .partnership-hero-title {
+        font-size: 2.8rem;
+    }
+}

@@ -1,0 +1,242 @@
+/* Contact Us Page Styles */
+
+.contact-page-container {
+    background-color: #f7f6f0;
+    /* Soft beige matching design */
+    min-height: calc(100vh - 80px);
+    /* Adjust based on navbar height */
+    padding: 4rem 2rem;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.contact-content-wrapper {
+    display: flex;
+    gap: 2rem;
+    max-width: 1250px;
+    width: 100%;
+}
+
+/* --- Form Card --- */
+.contact-form-card {
+    background-color: white;
+    border-radius: 12px;
+    padding: 2.5rem;
+    flex: 2;
+    /* takes up more space */
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.03);
+}
+
+.contact-form-header {
+    text-align: center;
+    margin-bottom: 2.5rem;
+}
+
+.contact-form-header h2 {
+    color: #059669;
+    font-size: 2rem;
+    margin-bottom: 0.5rem;
+}
+
+.contact-form-header p {
+    color: #6b7280;
+    font-size: 0.95rem;
+    max-width: 400px;
+    margin: 0 auto;
+    line-height: 1.5;
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+}
+
+.form-row {
+    display: flex;
+    gap: 1.5rem;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    gap: 0.5rem;
+}
+
+.form-row-phone {
+    /* To keep phone number full width if that was intended, or half width. Design had it occupying part of a row, let's just let it take full width or flex 1. Actually the screenshot shows it taking half width in layout terms, so let's let it be flex 1. But there's only one item, so let's set max-width. */
+}
+
+/* Specific styling for the phone row to match design more closely */
+.phone-group {
+    flex: 1;
+}
+
+.form-group label {
+    font-size: 0.85rem;
+    color: #4b5563;
+    font-weight: 500;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    padding: 0.65rem 1rem;
+    border: 1px solid #e5e7eb;
+    border-radius: 6px;
+    font-size: 0.9rem;
+    color: #111827;
+    outline: none;
+    transition: border-color 0.2s;
+    font-family: inherit;
+    background-color: white;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: #059669;
+}
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+    color: #9ca3af;
+}
+
+.form-group select {
+    appearance: none;
+    background-image: url("data:image/svg+xml;charset=UTF-8,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3e%3cpolyline points='6 9 12 15 18 9'%3e%3c/polyline%3e%3c/svg%3e");
+    background-repeat: no-repeat;
+    background-position: right 1rem center;
+    background-size: 1em;
+    cursor: pointer;
+}
+
+.phone-input-wrapper {
+    display: flex;
+    gap: 0.5rem;
+}
+
+.phone-input-wrapper select {
+    width: 90px;
+    flex-shrink: 0;
+}
+
+.phone-input-wrapper input {
+    flex: 1;
+}
+
+.submit-btn {
+    background-color: #059669;
+    color: white;
+    font-weight: 600;
+    padding: 0.75rem;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.2s;
+    font-size: 1rem;
+    margin-top: 0.5rem;
+}
+
+.submit-btn:hover {
+    background-color: #047857;
+}
+
+/* --- Info Card --- */
+.contact-info-card {
+    background-color: white;
+    border-radius: 12px;
+    padding: 3rem;
+    flex: 1;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.03);
+    height: fit-content;
+}
+
+.info-title {
+    color: #059669;
+    font-size: 1.4rem;
+    margin-bottom: 1rem;
+}
+
+.info-desc {
+    color: #6b7280;
+    font-size: 0.95rem;
+    line-height: 1.5;
+    margin-bottom: 2rem;
+}
+
+.info-item {
+    margin-bottom: 1.5rem;
+}
+
+.info-item h3 {
+    font-size: 0.85rem;
+    color: #374151;
+    margin-bottom: 0.25rem;
+    font-weight: 600;
+}
+
+.info-item p {
+    color: #6b7280;
+    font-size: 0.95rem;
+    margin: 0;
+}
+
+.info-link {
+    color: #059669;
+    text-decoration: none;
+    font-size: 0.95rem;
+}
+
+.info-link:hover {
+    text-decoration: underline;
+}
+
+.info-socials h3 {
+    font-size: 0.85rem;
+    color: #374151;
+    margin-bottom: 0.75rem;
+    font-weight: 600;
+}
+
+.social-icons {
+    display: flex;
+    gap: 0.75rem;
+}
+
+.social-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    border: 1px solid #374151;
+    color: #374151;
+    text-decoration: none;
+    transition: all 0.2s;
+}
+
+.social-icon:hover {
+    background-color: #374151;
+    color: white;
+}
+
+/* Responsive adjustments */
+@media screen and (max-width: 900px) {
+    .contact-content-wrapper {
+        flex-direction: column;
+    }
+
+    .form-row {
+        flex-direction: column;
+        gap: 1.5rem;
+    }
+
+    .phone-input-wrapper select {
+        width: 100px;
+    }
+}
